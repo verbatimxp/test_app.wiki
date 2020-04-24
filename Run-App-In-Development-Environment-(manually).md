@@ -13,7 +13,7 @@
 1.Создаем Роль:
 *   name:pushes_user
 *   password:pushes_test
-1. Создаем базу: 
+2.Создаем базу: 
 *   name:pushes_db
 *   role:pushes_user
 
