@@ -10,10 +10,10 @@
 *  pip install -r requirements.txt
 
 ## 4) Настраиваем postgres:
-* .Создаем Роль:
+### * Создаем Роль:
  *   name:pushes_user
  *   password:pushes_test
-* .Создаем базу: 
+### * Создаем базу: 
  *   name:pushes_db
  *   role:pushes_user
 
