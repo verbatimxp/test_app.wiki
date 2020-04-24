@@ -10,12 +10,12 @@
 *  pip install -r requirements.txt
 
 ## 4) Настраиваем postgres:
-1.Создаем Роль:
-*   name:pushes_user
-*   password:pushes_test
-2.Создаем базу: 
-*   name:pushes_db
-*   role:pushes_user
+* .Создаем Роль:
+ *   name:pushes_user
+ *   password:pushes_test
+* .Создаем базу: 
+ *   name:pushes_db
+ *   role:pushes_user
 
 ## 5)Инициализируем базу данных и создаем админа:
 *   python manage.py migrate
