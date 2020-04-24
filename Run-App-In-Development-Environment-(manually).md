@@ -1,7 +1,7 @@
-1)Клонируем репо:
+# 1)Клонируем репо:
 git clone https://github.com/verbatimxp/test_app.git
 
-2)Cоздаем виртуальное окружение (нужен python 3.6+):
+# 2)Cоздаем виртуальное окружение (нужен python 3.6+):
   -python3 -m venv test_app
   -source test_app/bin/activate
 
